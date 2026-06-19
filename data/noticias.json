@@ -1,0 +1,37 @@
+[
+  {
+    "id": 5,
+    "titulo": "Brasil investirá 129 milhões de reais para formar 5,8 mil profissionais em IA até 2028",
+    "previa": "o projeto “Trilhas IA”, em parceria com universidades de Manaus, Brasília, Campinas e Porto Alegre, prevê capacitar 1,8 mil desenvolvedores e 4 mil usuários dessas ferramentas, com objetivo de ampliar oportunidades para brasileiros e reforçar a capacidade do país de desenvolver soluções próprias na área. As informações são do site Convergência Digital.",
+    "data": "19/06/2026",
+    "imagem": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/06/mcti-lanca-programa-de-residencia-em-tics-para-formar-quase-seis-mil-profissionais-em-inteligencia-artificial/whatsapp-image-2026-06-17-at-14-22-41.jpeg/@@images/3856d691-5f36-456f-b679-d46bb22d5317.jpeg"
+  },
+  {
+    "id": 4,
+    "titulo": "Epic Games lança sistema semelhante ao Git voltada a jogos e softwares de entretenimento",
+    "previa": "o Lore foi desenvolvido para projetos modernos com arquivos grandes, como binários, oferecendo recursos de controle de versão, resolução de conflitos, commits e branches. O projeto foi escrito em Rust e está disponível no repositório “EpicGames/lore” no GitHub. As informações são do site Phoronix.",
+    "data": "18/06/2026",
+    "imagem": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2021/04/epic-games-store.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Falha na FIFA permitia acesso irrestrito aos feeds de transmissão da Copa do Mundo",
+    "previa": "segundo a pesquisadora BobDaHacker, bastava se cadastrar como agente de jogadores na plataforma oficial da entidade e explorar uma vulnerabilidade na API que não verificava a autorização do usuário. Com isso, era possível controlar o que vai ao ar nas TVs do público e nas telas dos comentaristas, além de sequestrar todas as câmeras simultaneamente e substituir toda a transmissão por um vídeo de pegadinha. A FIFA já corrigiu o problema",
+    "data": "17/06/2026",
+    "imagem": "https://tse1.mm.bing.net/th/id/OIP.9ovtv8LnARM-ucqU3LM02gAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 1,
+    "titulo": "Prefeitura do Rio de Janeiro é criticada após lançamento de modelo próprio de IA",
+    "previa": "Especialistas questionam os custos e a transparência do projeto apresentado pela prefeitura.",
+    "data": "16/06/2026",
+    "imagem": "https://s2-oglobo.glbimg.com/OFt-FA_ozvU8_ZDU0Z-9HSXVz-M=/0x0:6720x4480/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/4/h/P4QVZCRyKLDZ9yCoQTYw/110908670-rio-de-janeiro-rj-30-04-2025-rio-web-summit-meduardo-cavaliere-vice-prefeito-do-rio-de.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Justiça condena Apple, Google, Sony, Microsoft, Ubisoft, Electronic Arts, Riot Games, Konami e Tencent a pagar R$ 298 milhões por loot boxes em jogos",
+    "previa": "A decisão aponta práticas consideradas abusivas relacionadas à monetização de jogos eletrônicos.",
+    "data": "16/06/2026",
+    "imagem": "https://europeangaming.eu/portal/wp-content/uploads/2019/11/5-17.jpg"
+  }
+]
